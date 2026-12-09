@@ -1,7 +1,7 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+Prior to this project, Northstar Medical Group suffered from severe identity mismanagement caused by an 3rd party MSP that left their network unorganized and vulnerable. Employee accounts were created manually without standardized naming conventions, department structures, or clear role boundaries. As a result, users frequently received inconsistent or excessive permissions, creating major privilege-creep risks. Without proper access governance or audit trails, the organization faced significant compliance exposure regarding HIPAA regulations and Protected Health Information (PHI).
 
 ## Solution Overview
 [Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
