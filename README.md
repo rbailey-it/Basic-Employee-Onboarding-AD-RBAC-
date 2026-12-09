@@ -25,6 +25,6 @@ To fix their onboarding workflow, I rebuilt their identity environment from the 
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Solved a mock ticket where a user was given the incorrect access!
+* I fully documented my steps end-end
 
