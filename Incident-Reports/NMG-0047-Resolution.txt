@@ -1,6 +1,6 @@
-1. Jane's user Identity is in the Operations OU
-2. I found that Jane was in the Operations OU and she is suppose to be in HR OU, she is a Hr payroll specialist.
-3.Jane cooper is currently a member of : operations-user. She should be a member of: hr-user.
+Jane's user Identity is in the Operations OU
+I found that Jane was in the Operations OU and she is suppose to be in HR OU, she is a Hr payroll specialist.
+Jane cooper is currently a member of : operations-user. She should be a member of: hr-user.
 
 The reason this occured is because Jane was placed in the incorrect OU which led to her being granted the wrong scope of access.
 This is why the policies weren't applied to her properly.
