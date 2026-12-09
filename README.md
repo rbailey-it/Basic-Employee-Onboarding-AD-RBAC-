@@ -1,10 +1,10 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-Prior to this project, Northstar Medical Group suffered from severe identity mismanagement caused by an 3rd party MSP that left their network unorganized and vulnerable. Employee accounts were created manually without standardized naming conventions, department structures, or clear role boundaries. As a result, users frequently received inconsistent or excessive permissions, creating major privilege-creep risks. Without proper access governance or audit trails, the organization faced significant compliance exposure regarding HIPAA regulations and Protected Health Information (PHI).
+Northstar Medical Group is a fast-growing healthcare company whose previous MSP left their Active Directory environment unorganized. New employees were being onboarded manually with no consistent department structure, no Role-Based Access Control (RBAC), and zero audit trails. Because users were routinely given excessive, one-off permissions, the company faced serious privilege-creep and HIPAA compliance risks.
 
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
+To fix their onboarding workflow, I rebuilt their identity environment from the ground up by setting up the NMG.com Active Directory domain on Windows Server. I organized departments into clean Organizational Units (OUs) and replaced individual permissions with a flat RBAC security group structure so new hires only get day-one access required for their role. I also investigated and resolved support ticket NMG-0047 after a user was provisioned with incorrect permissions.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
@@ -12,7 +12,6 @@ Prior to this project, Northstar Medical Group suffered from severe identity mis
 ## Tools Used
 * Windows Server
 * Active Directory Domain Services
-* VirtualBox
 * UTM
 * RBAC
 * GitHub
