@@ -7,7 +7,7 @@ Northstar Medical Group is a fast-growing healthcare company whose previous MSP 
 To fix their onboarding workflow, I rebuilt their identity environment from the ground up by setting up the NMG.com Active Directory domain on Windows Server. I organized departments into clean Organizational Units (OUs) and replaced individual permissions with a flat RBAC security group structure so new hires only get day-one access required for their role. I also investigated and resolved support ticket NMG-0047 after a user was provisioned with incorrect permissions.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+(https://www.loom.com/share/8cfd1544d1574620a971fd03c924ce16)
 
 ## Tools Used
 * Windows Server
